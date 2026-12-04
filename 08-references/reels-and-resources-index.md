@@ -2,7 +2,7 @@
 
 Every filed reference in the order it appears in the archive (groups are mostly newest-first). Full text: `saved-references-part-*.md` in this folder.
 
-**299 indexed entries.**
+**301 indexed entries.**
 
 - brag — turn a project into a launch video, from the codebase (via @v.i.s.h.ai)
 - Portfolio hero inspiration — @echo__builds, "I hate boring Portfolio Websites" (Instagram reel)
@@ -309,3 +309,5 @@ Every filed reference in the order it appears in the archive (groups are mostly 
 - CafeFlow — free QR-ordering + restaurant-management platform, demoed end-to-end (@cafeflow.fun; page- and cover-verified; screened for FYP, rejected — live product, no ML core)
 - CafeFlow's own website — the live product site behind the CafeFlow reel (cafeflow.fun; homepage read in full; confirms the rejection verdict at the source)
 - AI Vehicle Damage Inspection as an FYP — Tchek / ALTO AI pitched as "the FYP we're missing" (@hammadcost; page- and cover-verified; banked as FYP Idea 16 "GariCheck" — Pakistani-market layer is the only original part)
+- "5 FYP Ideas Employers Actually Notice" — an idea-type framework, not specific projects (@m.usmanali098; audio- and caption-verified; framework reference only — nothing bankable)
+- GitSkins — turn a GitHub profile README into an animated pixel-art banner (@gitskins; audio- and caption-verified; correction: the animated banner is a paid Pro template, the free templates are plain — owner's call)

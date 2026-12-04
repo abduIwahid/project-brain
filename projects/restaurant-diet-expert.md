@@ -24,3 +24,6 @@ Two different official briefs arrived on **2026-11-24**: morning = SWI-Prolog ex
 - **When two official briefs conflict, the later one governs only once the owner confirms it** — and the superseded brief stays on file, labelled, not deleted.
 - **A repo scoped to one project stays scoped to one project** — references to sibling candidates don't belong in it, even as "related work".
 - **Paper-first gating:** no implementation before the paper + domain are approved; the shortlist is ranked by dataset availability first (public dataset beats a higher impact factor with an unfindable dataset).
+
+## Update — paper selection still pending (1–3 Dec 2026)
+- **TUE 1 DEC CLASS — OUTCOME STILL UNREPORTED; POST-CLASS FOLLOW-UP ASK DELIVERED 3 DEC ~07:47:** the instructor's paper selection in the Tue 1 Dec class was never reported back. Muse asked one line on 3 Dec: Rice Disease / Crop Nutrient / Education KBANN / no decision yet, plus whether the Assignment 2 question (0.0/40) got an answer. **Answer still pending at end of 3 Dec** — the 5th unanswered follow-up (27, 29, 30 Nov, 1 Dec, 3 Dec). The neuro-symbolic build stays blocked until the pick is known; build starts the day he reports it. Crop Nutrient full PDF: now confirmed open access (CC BY) — a phone tap on 'View PDF' is enough, no paywall.

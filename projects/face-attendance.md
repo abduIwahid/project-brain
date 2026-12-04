@@ -36,3 +36,7 @@
 
 ## Status (2026-11-26)
 Phases 0–3 closed and live: landing → register (consent-gated camera) → verify (selfie + sampled GPS, server-decided) → teacher log with date filter + .xlsx export → class settings + student management. 35/35 tests passing. Frontend rebuilt in the Aurora system 2026-11-23 (presentation-only; logic/tests untouched). Remaining (Phase 4): demo-cohort seed (consenting classmates vs clearly-labelled fictional entries — decision open) + threshold tuning (needs real faces) + a real-data .xlsx download check on the owner's phone, then production readiness.
+
+## Supabase pause (1–2 Dec 2026)
+- **Warning 1 Dec:** Supabase warned this project (ref `bwjgtbuytiemssovxrgy`, via Vercel Marketplace) will be paused soon for free-tier inactivity — the same warning that already PAUSED the WhyRisk project the same day.
+- **UPDATE 2 Dec — CONFIRMED PAUSED:** Supabase emailed 1 Dec 17:41 PKT that the project was actually PAUSED after 7 days of inactivity. Until unpaused, login, registration and attendance logging fail even though the site may still load. Unpause ask delivered to the owner 2 Dec 08:17 PKT (dashboard Resume link, ~1 minute, 90-day restore window); still unconfirmed. WhyRisk carries the same state — see `medisight.md`. After both unpauses, set the keep-alive routine so neither pauses again.

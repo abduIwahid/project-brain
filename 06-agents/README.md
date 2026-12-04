@@ -2,7 +2,7 @@
 
 **What this folder is:** how to build agent systems that survive real judging and real users — distilled from a complete hackathon build and from the team that beat it.
 
-## File
+## Files
 `agent-playbook.md` covers:
 - **The architecture: "the model reads, code decides."** The model only extracts structured facts; planning, arithmetic and validation are deterministic code. Fact base with supersession, a constraint validator, transactional updates (a bad update rolls back, never corrupts), a deterministic pre-scan, and a fully honest trace of every model call.
 - **Token discipline** — rules label the obvious before the model reads; the smallest adequate model; one call per message where possible.

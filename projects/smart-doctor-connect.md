@@ -29,8 +29,8 @@ Live demo (per README): smartdoctor-ai.vercel.app.
   JSON file on disk), GET /api/symptoms. The file is re-read from disk on every
   request; there is no database.
 - Deployment: vercel.json uses the legacy builds/routes format routing all
-  traffic to server.js as a function. package.json author is still the
-  placeholder "Your Name".
+  traffic to server.js as a function. package.json author was the
+  placeholder "Your Name" — **FIXED 2 Dec 2026: changed to Abdul Wahid, commit 807e2c11, blob-SHA verified** (daily improvements pass).
 
 ### Strengths
 - The graceful-degradation design is right for a hackathon: no key → the demo

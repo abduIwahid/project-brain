@@ -28,3 +28,10 @@ verdict here before adopting it as standing kit.
 | GoogleChrome/modern-web-guidance | 27K | **Official Chrome-team agent skills** that embed current web-platform best practices (incl. browser-compat data) into a coding agent — the frontend counterpart to the toolbox above; reach for it when the agent writes web code that must actually work in real browsers. |
 | VoltAgent/awesome-agent-skills | 38K | **The index, not another skill** — a curated collection of 1,000+ agent skills from official dev teams and the community (Claude Code, Codex, Gemini CLI, Cursor). Check here FIRST when a task needs a skill the table above doesn't cover, instead of installing one-off lists. |
 | MengTo/Skills | 8.5K | **Agent skills for designers and builders** (from DesignCode) — the design-flavoured end of the skills world; the one to try when the job is taste, layout and visual quality rather than plumbing. |
+
+## New finds — weekly research, 4 Dec 2026 (vetted via GitHub API: real, reachable, actively maintained)
+
+| Repo | Stars (4 Dec 2026) | Verdict — what it is for |
+|---|---|---|
+| anthropics/skills | 204K | **The official source.** Anthropic's own public repo of reference agent skills — including document skills that produce clean Word, PowerPoint, Excel and PDF files. Every other skills list points here; check this first when a task needs a skill, and the document skills directly serve assignment/doc work. |
+| mattpocock/skills | 339K | **Small composable engineering skills** from a working engineer's own setup (`grill-me` questions a plan until it is clear, `handoff` compresses a session so another can continue it). The opposite philosophy to a heavy methodology — try one at a time, which matches this toolbox's own trial rule. |

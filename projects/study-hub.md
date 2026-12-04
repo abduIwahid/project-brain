@@ -199,3 +199,27 @@ round; pairs with the view-first files change.
 - NOTICES: PAI examDate 2026-11-04 → 2026-11-12 in notices.json (commit cbb2626, 2 Nov) after the PAI move; all six exam dates live-verified correct (KRR 11-05, DAA 11-06, OS 11-07, Stats 11-07, Web 11-10, PAI 11-12).
 - **ANNA FOUNDING BUILDER PROGRAM — INVITED 5 Nov 14:21 PKT:** email from Isabel at anna.partners inviting the Study Hub by name (course portal, summaries, quizzes, viva questions) to the Anna Founding Builder Program: $80,000 total monthly pool, grants by usage tier; first tier (200+ monthly users) = $50/month. Founding Builder qualification deadline **30 Nov 2026**. Earning anything would mean publishing the Hub as an Anna app — possibly a rebuild/migration off Vercel + Supabase. DECISION DEFERRED to after his last midterm (12 Nov), NOT a quick win. Draft reply ready but NOT SENT (yes to a quick overview, notes midterm week until 12 Nov, asks as-is vs migrate; commits nothing) — sending awaits his go-ahead. See MASTER-PLAN §5.
 - POST-MIDTERMS QUEUE (unchanged): frontend round (item 127 grouped lists + LICENSE + canary), admin Delete silent-fail bug, ~5-min list lag after upload.
+
+## 2026-11-27 consolidation note (nightly pass)
+- **STATE: 81 files, 249 AI caches** (was 78/240). Three OS lectures converted PPT→PDF and uploaded + live-verified 27 Nov under Operating Systems → Lectures: Chapter 8 Deadlocks (45 pp), Chapter 9 Main Memory (67 pp), Memory Management (40 pp). Pre-cache generated the 9 missing caches (11:13 sweep; 240→249). The Chapter 8 file is a Deadlocks deck, distinct from the pre-existing Stallings Deadlock.pdf.
+- "Request a Material" check 27 Nov 08:46: still 1 total response (25 Oct, DAA Lec 1/9/10 — closed).
+- LOCAL clone still stale at 69 entries — always base files.json edits on the REMOTE file.
+
+## 2026-11-28 / 2026-11-29 consolidation notes (nightly pass)
+- **STATE: 81 files, 249 AI caches — steady both days** (every 30-min sweep clean, generated 0, failed 0). No uploads 28–29 Nov.
+- "Request a Material" checks 28/29 Nov 08:46: still 1 total response (25 Oct — closed).
+
+## 2026-12-01 consolidation note (nightly pass)
+- **STATE: 85 files, 261 AI caches** (was 81/249). Four lectures uploaded + live-verified 1 Dec evening: Statistics — Random Variables, Joint Distributions, Expectation and Discrete Models (81 pp); Web — JavaScript Regular Expressions Tutorial (PPTX→PDF, 12 slides) + Document Object Model DOM-v2 (PPTX→PDF, 9 slides); DAA — Dynamic Programming Complete Unit (72 pp: Edit Distance, LCS, Matrix Chain Multiplication; a DIFFERENT deck from the existing DP Fundamentals Knapsack/Coin Change lecture — both coexist, nothing overwritten).
+- **Pre-cache 1 Dec 21:02: generated 241, failed 2** — the DAA Dynamic Programming (Knapsack/Coin Change) quiz cache failed twice ("Remote end closed connection without response"); JS Fundamentals viva failed once then succeeded on retry. Reported to the owner per the failure rule. 21:43 sweep generated the 12 missing caches for the new files (failed 0); later sweeps clean (261 present, to_generate 0).
+- **Tooling lesson: the binary-push script prints an InvalidURL traceback at its contents-API verify step whenever the remote path contains spaces, but the Git-Data-API commit itself LANDS — always confirm via the recursive git tree's blob SHAs, not the traceback.**
+- "Request a Material" check 1 Dec 08:46: still 1 total response (25 Oct — closed).
+
+## 2026-12-02 consolidation note (nightly pass)
+- **STATE: 85 files, 261 AI caches — steady all day** (every 30-min precache sweep clean, generated 0, failed 0). No uploads 2 Dec.
+- "Request a Material" check 2 Dec 08:46: still 1 total response (25 Oct — closed).
+- Note: OS Assignment 4 (5 pp) + Web Lab 08 (10 pp) were built + delivered 2 Dec as assignment files — NOT hub uploads; both submissions unconfirmed.
+
+## 2026-12-03 consolidation note (nightly pass)
+- **STATE: 87 files, 267 AI caches** (was 85/261). Two DAA lectures uploaded + live-verified 3 Dec: Graph Traversal BFS & DFS (64 pp) and Graph Traversal Practice Graphs (5 pp, BFS/DFS practice worksheets), both in 5th Semester/DAA/Lectures. Precache generated 3 + 3 + 1 caches for them (09:13, 09:43, 10:13 sweeps); all later sweeps clean (267 present, to_generate 0).
+- "Request a Material" check 3 Dec 08:46: still 1 total response (25 Oct — closed).

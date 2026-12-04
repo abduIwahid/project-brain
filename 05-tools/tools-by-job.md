@@ -14,6 +14,7 @@ The agent/AI toolbox (Ponytail, Hallmark, Impeccable, last30days, REA, Graphify,
 - **getlayers.ai** — finished sites as full build prompts (method in `../07-prompts/mega-prompt-method.md`).
 - **GSAP + ScrollTrigger**, **three.js** — deliberate motion/WebGL (see the Helix Hero prompt).
 - **Sileo** — React toasts done properly.
+- **SaaS Boilerplate** (github.com/ixartz/SaaS-Boilerplate, 7.5K stars, MIT, pushed 1 Dec 2026) — free full-stack Next.js 16 starter: multi-tenancy + RBAC, Clerk auth, Drizzle ORM, Stripe billing, shadcn/ui, Vitest + Playwright, Sentry, GitHub Actions CI. The actively maintained free starter in a field where the official Vercel one has gone stale — reach for it when a new product needs auth + billing + tests from day one instead of a bare scaffold.
 
 ## Backend & hosting (free tiers that work)
 - **Vercel** — Next.js and static sites, serverless functions, custom domains.
@@ -21,6 +22,7 @@ The agent/AI toolbox (Ponytail, Hallmark, Impeccable, last30days, REA, Graphify,
 - **Render** (free web services) + **UptimeRobot** `/health` pings — free backends that stay awake.
 - **Hugging Face Spaces** — ML demos and fallback model hosting.
 - **Cloudflare** — DNS, and Pages/Workers when a second host is useful.
+- **FastAPI full-stack template** (github.com/fastapi/full-stack-fastapi-template, 46K stars, MIT, pushed 3 Dec 2026) — the official production-ready template by FastAPI's creator: FastAPI + SQLModel + PostgreSQL + React + shadcn/ui + Docker + CI/CD. The missing starter for his FastAPI backend stack — reach for it when a new FastAPI + React product starts, instead of wiring the stack by hand.
 
 ## Database & BaaS
 - **Supabase** — Postgres + auth + RLS + storage (the default for new full-stack work).
@@ -41,5 +43,6 @@ The agent/AI toolbox (Ponytail, Hallmark, Impeccable, last30days, REA, Graphify,
 ## Learning
 - **NASA Open Science training** (science.nasa.gov/open-science/training) — free, certificated: Open Science Essentials (~2h) and Open Science 101 (~12h); FAIR data and reproducible research, directly useful for ML work.
 - **MiniMind** (github.com/jingyaogong/minimind, 72K stars) — train your own 64M-parameter LLM from scratch in ~2 hours, in plain PyTorch (pretraining, fine-tuning, LoRA, DPO, RL). The fastest honest way to learn what actually happens inside LLM training instead of only calling APIs — the right first step before any FYP that trains its own model. Sibling repos: minimind-v (65M VLM) and minimind-o (0.1B omni model).
+- **DVC** (github.com/treeverse/dvc, 16K stars, Apache-2.0, pushed 1 Dec 2026) — Git-style versioning for datasets and model files, so an ML run is repeatable on the same data. Not yet used in his projects — the missing layer beside MLflow (MLflow tracks runs, DVC versions the data); the one to reach for when an FYP or ML project needs reproducible data + model versioning.
 - **roadmap.sh** — public learning roadmaps for almost every stack role.
 - **free-for-dev** (github.com/ripienaar/free-for-dev) — the maintained index of free tiers for developers; check it before paying for anything.

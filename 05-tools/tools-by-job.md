@@ -28,6 +28,10 @@ The agent/AI toolbox (Ponytail, Hallmark, Impeccable, last30days, REA, Graphify,
 - **Supabase** — Postgres + auth + RLS + storage (the default for new full-stack work).
 - **Neon** — serverless Postgres when Supabase is more than the job needs.
 
+## ML / LLM operations
+- **Langfuse** (github.com/langfuse/langfuse, 38.5K stars, MIT core, pushed 11 Dec 2026) — open-source LLM/agent observability, evals and prompt management: the "what did my AI feature actually do in production" layer. MLflow tracks training runs, not live LLM calls — this is the missing half beside it.
+- **uv** (github.com/astral-sh/uv, 93K stars, Apache-2.0, pushed 11 Dec 2026) — extremely fast Python package/project manager (Rust); replaces pip/venv/pyenv friction in FastAPI and ML projects.
+
 ## Quality, SEO, audit
 - **is-it-vibecoded** (is-it-vibecoded.vercel.app) — a slop-score sanity check for AI-built sites; pair with the de-slop list in `../01-design-system/frontend-preferences.md`.
 - **Google Search Console** — verify, submit sitemap.xml, keep robots.txt + llms.txt + OG cards in place (raster og:image, same-domain, redirect-free).
@@ -44,5 +48,6 @@ The agent/AI toolbox (Ponytail, Hallmark, Impeccable, last30days, REA, Graphify,
 - **NASA Open Science training** (science.nasa.gov/open-science/training) — free, certificated: Open Science Essentials (~2h) and Open Science 101 (~12h); FAIR data and reproducible research, directly useful for ML work.
 - **MiniMind** (github.com/jingyaogong/minimind, 72K stars) — train your own 64M-parameter LLM from scratch in ~2 hours, in plain PyTorch (pretraining, fine-tuning, LoRA, DPO, RL). The fastest honest way to learn what actually happens inside LLM training instead of only calling APIs — the right first step before any FYP that trains its own model. Sibling repos: minimind-v (65M VLM) and minimind-o (0.1B omni model).
 - **DVC** (github.com/treeverse/dvc, 16K stars, Apache-2.0, pushed 1 Dec 2026) — Git-style versioning for datasets and model files, so an ML run is repeatable on the same data. Not yet used in his projects — the missing layer beside MLflow (MLflow tracks runs, DVC versions the data); the one to reach for when an FYP or ML project needs reproducible data + model versioning.
+- **MarkItDown** (github.com/microsoft/markitdown, 201K stars, MIT, pushed 3 Dec 2026) — converts Office/PDF/etc. documents to clean Markdown: exactly the ingestion step for study material, assignment docs, and feeding documents to agents/RAG. Small, single-purpose, official Microsoft repo.
 - **roadmap.sh** — public learning roadmaps for almost every stack role.
 - **free-for-dev** (github.com/ripienaar/free-for-dev) — the maintained index of free tiers for developers; check it before paying for anything.

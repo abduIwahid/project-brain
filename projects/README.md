@@ -1,6 +1,6 @@
 # Projects — the per-project brains
 
-**What this folder is:** the working record of 32 real projects — what was built, the decisions taken, the defects found, and the lessons kept. The general files in this repo (design system, toolkits, process) were distilled from these records. Sanitized for sharing: no credentials, no personal data — knowledge only.
+**What this folder is:** the working record of 35 real projects — what was built, the decisions taken, the defects found, and the lessons kept. The general files in this repo (design system, toolkits, process) were distilled from these records. Sanitized for sharing: no credentials, no personal data — knowledge only.
 
 ## How to use this folder
 - **Resuming a project?** Read its file first — it holds the current state, the open items and the traps already discovered.
@@ -19,7 +19,7 @@
 | `anna-study-hub.md` | **Study Hub — Anna Edition** — a per-user AI study app built for a marketplace builder program (own resources → summaries/quizzes/viva); Phases 0–3 done, publish target 29 Nov |
 | `digitnet.md` | **DigitNet** — handwritten digit recognition (PAI semester project): a from-scratch NumPy network, 98.51% MNIST, live mouse + air-writing demo; v3.2/v3.3 retrains regressed and were NOT deployed |
 | `fyp-ideas.md` | **FYP (Final Year Project)** — the 3-semester guide system: hard filters, the 4-question judging order, the idea bank's Top 4, and the official AIC498/AIC499 rules |
-| `restaurant-diet-expert.md` | **Restaurant Diet Expert (KRR neuro-symbolic project)** — DL predictions as symbolic facts over a 20–25-rule KB; two conflicting briefs, paper shortlist, Rice Disease as the #1 pick |
+| `restaurant-diet-expert.md` | **Restaurant Diet Expert / Diet Check (KRR neuro-symbolic project)** — ResNet-18 (25 dishes, 77%) + 597-fact KB + 25 rules with inference trace; built 8 Dec, live on Streamlit Cloud |
 | `nearsend.md` | NearSend — peer-to-peer file sharing |
 | `predictly.md` | Predictly — Pakistani real-estate price prediction |
 | `churnex.md` | Churnex — customer churn prediction product |
@@ -41,4 +41,7 @@
 | `pac-man.md` | Pac-Man build |
 | `nova-storefront-demo.md` | Nova — a demo storefront |
 | `certificates.md` | The certificates collection repo and its conventions |
+| `hacksphere-26.md` | **HackSphere '26** — two rounds: Flood Relief agent (7th of 20+, 88.5/100) and Apna Kiryana (10th of 12 finalists); "the model only reads, code validates" |
+| `evently.md` | **Evently** — QR + guest-selfie photo finder for events; demo live same day; scenes never copy between projects |
+| `tabletap.md` | **TableTap** — per-table QR restaurant ordering; owner side built, not deployed yet; kitchen-confirm anti-prank gate |
 | `profile-readme.md` | The GitHub profile README and its metrics workflow |

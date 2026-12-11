@@ -477,3 +477,21 @@ From reel #258's format, owner-tuned over ~10 preview rounds. THE RULE (owner's 
 - **CV.pdf — CLOSED 1 Dec (supersedes any "not yet received" line above):** the owner sent his own updated PDF (DigitNet added, Customer Churn removed, order WhyRisk → Plan Banao → DigitNet → Study Hub — his final word, do not re-litigate); uploaded as public/CV.pdf, commit 7abd7a51, live hash-verified. His editor strips hyperlinks on every export (0 annotations in his file) — Muse embedded 13 real URI annotations (8 project Live/GitHub + email/LinkedIn/GitHub/tel/footer; WhyRisk Live → /welcome direct, not the 308-redirecting root); final version commit 3550708b, live hash-verified with all 13 annotations. **STANDING LESSON: re-embed the 13 annotations on EVERY new CV.pdf he sends, before uploading.** Only his phone tap-test confirmation is still pending. The owner updates CV.pdf HIMSELF; Muse supplies copy-ready text only. Do NOT edit CV.pdf content directly.
 - **RECONCILE:** the 22 Nov gallery order above (Plan Banao → WhyRisk → Study Hub) is superseded by the 30 Nov order with DigitNet inserted at #3. The 28 Nov "Portfolio package-lock out of sync" question is CLOSED — REFUTED 3 Dec against remote main (lenis present in the lockfile, `npm ci --dry-run` passes, 424 packages); the Dec 2 daily claim read a stale local clone (predating the 24 Nov sync commit). Correction delivered to the owner 3 Dec; do not re-raise without a fresh remote-main check.
 - **3 DEC 2026 — DIGITNET LIVE RE-VERIFIED:** fresh live check 3 Dec 07:21 PKT confirms DigitNet IS live — home gallery order Plan Banao → WhyRisk → DigitNet (#3) → Study Hub → NearSend, with DigitNet description (from-scratch NumPy NN, 98.5% MNIST, "not a digit" reject class) + drawdigits.vercel.app screenshot; /cv shows DigitNet #2 (checked 2 Dec). Supersedes the stale "not live yet" tracking state and the 30 Nov 23:47 failed deploy — a later deploy succeeded; nothing broken.
+
+## Update — 5–8 Dec 2026
+
+- **5 Dec:** Apna Kiryana + Relief Planner added. Owner's project order:
+  Apna Kiryana → Plan Banao → WhyRisk → DigitNet → Relief Planner → …
+  **The home gallery is top-five only** — 7 panels overflowed the fixed
+  geometry by ~140px at 1440px wide (measured, not guessed). The /cv page
+  shows the top 5; the PDF CV carries 3 projects. CV link annotations must be
+  re-embedded after any PDF rebuild (standing rule). Two landing-preview
+  concepts rejected/paused — a preview only counts if it works standalone.
+- **6 Dec:** Evently, TableTap and Face Attendance added (15 projects
+  documented). **Status-tag system:** In Progress / Demo Paused via an
+  optional Zod `tag` field; every demo and repo URL curl-checked before
+  listing. Evently's tag came off the same night its demo completed. A dead
+  demo was removed and replaced with an honest limitation line — never link
+  to something that doesn't run.
+- **8 Dec:** the one-question-at-a-time contact form (saved-reference #315)
+  filed as a candidate, not applied.

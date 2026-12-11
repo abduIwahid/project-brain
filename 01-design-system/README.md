@@ -17,6 +17,9 @@
 | `aurora-library.md` | The all-pages Aurora capture distilled: 131 routes in 16 sections, capture status + one-line structure summary per page, baseline/dark tokens | When rebuilding a specific Aurora page (dashboard, app, auth) — find its skeleton here first |
 | `grunge-template.md` | A monochrome giant-type brutalist portfolio template, distilled to tokens + structure | The saved alternative when a bold type-led look is wanted |
 | `watermelon-landing-template.md` | A dark technical landing system + how it was adapted into WhyRisk (design yes, its colours no) | When adapting any supplied template: take the design + motion, keep the project's own tokens |
+| `anti-ai-slop-checklist.md` | The tells that make a site read AI-generated, and their fixes | Before shipping any page; pair with the audit playbook |
+| `website-skills-joanna.md` | The installed website-skills set (52 skills: designer / animator / library) + idea sources + starter-prompt structure | When starting any website project — standing rule since 9 Dec 2026 |
+| `charles-unslop.md` | Summary of the charles-unslop repair method: audit tells → subtract → nine passes (CC-BY-4.0, credited) | When an existing page reads AI-generated |
 | `animation-and-motion.md` | Animation vocabulary (16 types), motion principles, and the 10 scroll effects with verdicts | When a surface needs motion — pick from the vocabulary, respect the cautions |
 
 ## How to use this folder on a new project

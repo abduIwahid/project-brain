@@ -16,3 +16,14 @@
 - **Deadline:** still unknown (the owner has not stated it).
 - **Open:** v3.4 decision pending (do NOT start unprompted); the owner's phone retest of air-tracking precision + two-hand fullscreen gesture; CV.pdf phone tap-test confirmation; EMNIST letters extension (offered, NOT approved); viva prep.
 - **Lessons recorded:** (1) demo preprocessing mattered more than the model — true MNIST bbox preprocessing fixed simulated hand-drawn accuracy 66.1% → 97.0% on v1 weights alone; (2) training junk must match demo scale/preprocessing exactly; (3) one-hot encoding must derive class count from the output layer, never hardcode it; (4) v3.2 underfit lesson — junk share ~38% of the set at only 12 epochs underfits even when the per-family fix works; rebalance junk share AND raise epochs together, and gate on the 7-shape exact-demo-pipeline test, not just held-out metrics; (5) **never keep the only weight backups in /tmp** — they were lost when the VM cleared it; keep weights in the workspace and treat the GitHub repo as the v3 source of truth; (6) a stray fragment from a perf round can kill a whole page silently — every edit gets a live load check, not just a syntax check; (7) long jobs need a watcher at launch (SELF-MONITORING RULE) — a silent stall costs hours if nobody watches.
+
+## Update — 9 Dec 2026: premium rebuild (ADR-020)
+
+Rebuilt with the newly installed website-skills set: demo-is-the-hero
+two-column layout, Space Grotesk display + Plus Jakarta body, a live ghost
+numeral, GSAP/ScrollTrigger with IntersectionObserver fallback and
+reduced-motion support. Slop removed: marquee, breadcrumbs, badge pills,
+accent-coloured word. **Model, gates and gestures byte-untouched** — proven by
+script diff, not asserted. This supersedes the 30 Nov landing page described
+above. Deployment lesson: the host's git integration silently didn't deploy;
+shipped via the deploy script and md5-verified live. Width matrix 320–1920 clean.

@@ -35,3 +35,10 @@ verdict here before adopting it as standing kit.
 |---|---|---|
 | anthropics/skills | 204K | **The official source.** Anthropic's own public repo of reference agent skills — including document skills that produce clean Word, PowerPoint, Excel and PDF files. Every other skills list points here; check this first when a task needs a skill, and the document skills directly serve assignment/doc work. |
 | mattpocock/skills | 339K | **Small composable engineering skills** from a working engineer's own setup (`grill-me` questions a plan until it is clear, `handoff` compresses a session so another can continue it). The opposite philosophy to a heavy methodology — try one at a time, which matches this toolbox's own trial rule. |
+
+## New finds — weekly research, 11 Dec 2026 (vetted via GitHub API: real, reachable, actively maintained)
+
+| Repo | Stars (11 Dec 2026) | Verdict — what it is for |
+|---|---|---|
+| obra/superpowers | 336K | **The heavyweight-methodology end** of the skills spectrum: an agentic skills framework + development methodology (brainstorm → plan → TDD → review) for coding agents. Held from last week precisely because it contrasts with mattpocock/skills' small-composable approach — pick per task size, not by loyalty. MIT, pushed 11 Dec. |
+| addyosmani/agent-skills | 124K | **Production-grade engineering skills** for AI coding agents from a Chrome-team engineer — performance/web-quality flavoured, which fits a frontend-heavy stack. MIT, pushed 3 Dec. |

@@ -50,3 +50,14 @@ Muse is the owner's personal FYP guide for the next 3 semesters — continuously
 
 ## Links
 - Idea bank repo: github.com/abduIwahid/fyp-ideas (private) — IDEAS.md, PLAN.md, TOP100.md, RESOURCES.md, official/, references/, brain/
+
+## Update — 6 Dec 2026: second weekly research pass
+
+Three banked ideas repriced DOWN by this year's literature — the standing
+lesson: **check originality (Q4) against the current year's papers and tools,
+not last year's memory.** GroundTutor 57→53 (ChemBot + Cite-or-Decline
+published the exact concept), Nastaliq OCR 54→52, UrduVoice 54→52. Shortlist
+unchanged (Ishara / CampusGPT / RetinaScreen / BowlGuard). Three fresh threads
+researched, none banked (skin screening, malaria, cataract — occupied or
+already validated). TOP100 index 49→51. "Be Present" (saved-reference #304)
+judged not-an-FYP, with reasons: a shipped product with no ML core.

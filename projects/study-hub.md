@@ -223,3 +223,15 @@ round; pairs with the view-first files change.
 ## 2026-12-03 consolidation note (nightly pass)
 - **STATE: 87 files, 267 AI caches** (was 85/261). Two DAA lectures uploaded + live-verified 3 Dec: Graph Traversal BFS & DFS (64 pp) and Graph Traversal Practice Graphs (5 pp, BFS/DFS practice worksheets), both in 5th Semester/DAA/Lectures. Precache generated 3 + 3 + 1 caches for them (09:13, 09:43, 10:13 sweeps); all later sweeps clean (267 present, to_generate 0).
 - "Request a Material" check 3 Dec 08:46: still 1 total response (25 Oct — closed).
+
+## Update — 4–9 Dec 2026
+
+Steady state, condensed: 87 files / 267 precaches → **89 files on 8 Dec** (two
+PAI Object Tracking PDFs, PPTX/DOCX converted to PDF, live-verified). The
+precache backlog cleared on 4 Dec (261 generated; transient failures
+auto-retry — don't hand-fix what retries itself). A 3D library landing preview
+was delivered 5 Dec; verdict pending, live site untouched. On 9 Dec a "wrong
+PDF opens" complaint was investigated and NOT reproduced (three different PDFs
+opened correctly in a live click test) — **lesson: check the live site first
+and suspect phone/in-app-browser cache before re-fixing anything.** Base any
+`files.json` edit on the remote copy; a local clone goes stale silently.

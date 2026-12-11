@@ -27,3 +27,29 @@ Two different official briefs arrived on **2026-11-24**: morning = SWI-Prolog ex
 
 ## Update — paper selection still pending (1–3 Dec 2026)
 - **TUE 1 DEC CLASS — OUTCOME STILL UNREPORTED; POST-CLASS FOLLOW-UP ASK DELIVERED 3 DEC ~07:47:** the instructor's paper selection in the Tue 1 Dec class was never reported back. Muse asked one line on 3 Dec: Rice Disease / Crop Nutrient / Education KBANN / no decision yet, plus whether the Assignment 2 question (0.0/40) got an answer. **Answer still pending at end of 3 Dec** — the 5th unanswered follow-up (27, 29, 30 Nov, 1 Dec, 3 Dec). The neuro-symbolic build stays blocked until the pick is known; build starts the day he reports it. Crop Nutrient full PDF: now confirmed open access (CC BY) — a phone tap on 'View PDF' is enough, no paywall.
+
+## Update — 8–9 Dec 2026: built complete, live
+
+The diet direction was revived and the class project **built complete on
+8 Dec**: ResNet-18 over 25 Food-101 dishes (**77% test / 72.4% val**), a
+597-fact knowledge base, 25 rules with a forward/backward inference engine
+that shows its trace, CLI + Streamlit UI, **55/55 tests**. Public repo:
+`diet-recommendation-neuro-symbolic` (99 files). Reference paper: NutriRec
+(Deng & Tu, IEEE Access 2026, DOI 10.1109/ACCESS.2026.3660702) — the KB layer
+is the declared extension. Report 15 pages, 13-slide deck. Standing rule from
+this round: project reports = consistent font sizes, visuals/graphs, concise
+main points — not every detail at length.
+
+**Live 9 Dec at diet-check.streamlit.app** (Streamlit Cloud — GitHub Pages
+can't run Python). The 44.8 MB checkpoint is hosted on Hugging Face and
+downloaded on first run, after Git Data API blob uploads kept returning 422 —
+**large model files belong on a model hub, not in git.** Frontend rebuilt
+multipage, then de-boxed: no white frosted boxes over the background, content
+flows on the background itself (now a standing design rule — see
+`../01-design-system/anti-ai-slop-checklist.md`).
+
+Honest limitations, kept on record: BMI/age/dislikes are collected but not yet
+consumed by the rules; some answers lack proof traces; the backbone is frozen
+(head-only training); Food-101 came via the HF mirror `ethz/food101` because
+the official tarball 404s. Instructor demo 11 Dec — outcome pending, approval
+not assumed.

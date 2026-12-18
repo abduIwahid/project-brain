@@ -27,3 +27,9 @@ accent-coloured word. **Model, gates and gestures byte-untouched** — proven by
 script diff, not asserted. This supersedes the 30 Nov landing page described
 above. Deployment lesson: the host's git integration silently didn't deploy;
 shipped via the deploy script and md5-verified live. Width matrix 320–1920 clean.
+
+## Update — 14–18 Dec 2026: two gestures, v4 ensemble live
+
+- **14 Dec:** air-writing cut to exactly **2 gestures** — pinch draws, fist held 1.2s clears. Point/palm/peace/two-hand removed: fewer gestures, fewer false triggers. Simulation 12/12.
+- **17 Dec: v4 ensemble LIVE** after the owner's real-draw test failed the old model (off-centre draws got confident guesses). New larger network 784→256→128→11, Adam, 205,000 images, **98.97% test** (99.94% when it answers), **85% confidence gate** — below it the demo says "Not sure" instead of guessing. Lesson: judge a model on messy real input, not the benchmark; a confidence gate that refuses beats a confident wrong answer. v3 kept as backup.
+- **18 Dec:** live-neuron forward-pass visualisation (784→256→128→11, replay) added for viva/demo. A character/sequence recogniser (EMNIST) exists as a **local preview only** — not pushed, not deployed; the live site stays digits-only.

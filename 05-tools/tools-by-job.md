@@ -32,6 +32,9 @@ The agent/AI toolbox (Ponytail, Hallmark, Impeccable, last30days, REA, Graphify,
 - **Langfuse** (github.com/langfuse/langfuse, 38.5K stars, MIT core, pushed 11 Dec 2026) — open-source LLM/agent observability, evals and prompt management: the "what did my AI feature actually do in production" layer. MLflow tracks training runs, not live LLM calls — this is the missing half beside it.
 - **uv** (github.com/astral-sh/uv, 93K stars, Apache-2.0, pushed 11 Dec 2026) — extremely fast Python package/project manager (Rust); replaces pip/venv/pyenv friction in FastAPI and ML projects.
 
+- **Promptfoo** (github.com/promptfoo/promptfoo, ~28.6K stars, MIT, release 0.128.0 on 13 Dec 2026) — CLI/library for evaluating and red-teaming LLM apps: declarative prompt/model/test configs, side-by-side model comparison, prompt-injection/jailbreak scanning, CI gating. Now part of OpenAI but remains open source and MIT. Langfuse watches production calls; promptfoo is the pre-ship test suite beside it — reach for it before any AI feature faces users.
+- **Vercel AI SDK** (github.com/vercel/ai, Apache-2.0, v7 since Jun 2026, Node 22+/ESM) — provider-agnostic TypeScript toolkit for streaming AI features in Next.js/React: one API across model providers, `useChat` UI hooks, structured output, tool calling, agents. The default way to add a chat/assistant surface to a Next.js product without hand-rolling streaming; note plain model IDs route via Vercel's AI Gateway unless a provider package is configured directly.
+
 ## Quality, SEO, audit
 - **is-it-vibecoded** (is-it-vibecoded.vercel.app) — a slop-score sanity check for AI-built sites; pair with the de-slop list in `../01-design-system/frontend-preferences.md`.
 - **Google Search Console** — verify, submit sitemap.xml, keep robots.txt + llms.txt + OG cards in place (raster og:image, same-domain, redirect-free).

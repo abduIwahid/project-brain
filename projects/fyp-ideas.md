@@ -61,3 +61,7 @@ unchanged (Ishara / CampusGPT / RetinaScreen / BowlGuard). Three fresh threads
 researched, none banked (skin screening, malaria, cataract — occupied or
 already validated). TOP100 index 49→51. "Be Present" (saved-reference #304)
 judged not-an-FYP, with reasons: a shipped product with no ML core.
+
+## Update — 15 Dec 2026: Top 10 presented
+
+Top 10 scored /70 with sequels benched (a sequel never ranks first): Ishara 58, RetinaScreen 58, CampusGPT 56, BowlGuard 56, GroundTutor 53, KhansiCheck 53, QadamCheck 53, Nastaliq OCR 52, UrduVoice 52, Roman-Urdu NLP 51. Bench: Face Attendance 2.0 (59), AgriSymbol (55), WhyRisk-X (54) — higher scores, held back by the no-sequel rule. Final choice deliberately deferred to the 6th-semester supervisor conversation. Judging order stands: real problem → users attract themselves → domain relevance → not already implemented, with ambition/novelty weighing most.

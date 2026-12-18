@@ -8,6 +8,8 @@
 | `project-setup.md` | Start | How a project is set up so it stays coherent: fewer features, no half-rewrites, no leaked secrets |
 | `production-checklist.md` | Build → launch | The production-readiness checklist (auth flows, secrets hygiene, password UX, and the rest) |
 | `website-audit-playbook.md` | Before "done" | The 15-phase master audit: design system, responsive matrix, dark/light, Core Web Vitals, security headers, cross-browser, regression QA. Applies to EVERY website project automatically |
+| `project-kickoff-checklist.md` | Start | The open-at-every-project checklist: brain first, recommendations with reasons, design defaults, ship gates |
+| `document-format.md` | Writing | Article/report format spec: structure, page-break discipline, typography, no orphan words |
 | `pre-ship-gate.md` | Every change | No change is final until its LIVE check passes; the consistency sweep (a change is checked across the whole site in the same round); the asset-version rule (bump `?v=` + service-worker cache name with every asset change); post-change testing with seeded real data, not empty pages |
 
 ## The short version

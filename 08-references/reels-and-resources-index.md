@@ -2,7 +2,7 @@
 
 Every filed reference in the order it appears in the archive (groups are mostly newest-first). Full text: `saved-references-part-*.md` in this folder.
 
-**301 indexed entries.**
+**335 indexed entries.**
 
 - brag — turn a project into a launch video, from the codebase (via @v.i.s.h.ai)
 - Portfolio hero inspiration — @echo__builds, "I hate boring Portfolio Websites" (Instagram reel)
@@ -335,3 +335,8 @@ Every filed reference in the order it appears in the archive (groups are mostly 
 - Build your own WhatsApp CRM free — open-source, Meta's official WhatsApp API (@alchemystguy; audio- and caption-verified)
 - The same free WhatsApp CRM, second promoter (@aadit.yaai; audio- and caption-verified)
 - "Learn Full Stack Development in THIS order to land Job in 2027" — 8-stage roadmap (@avani.codes; screenshot-verified; filed as a gap checklist, not a plan)
+
+- "20 Signs a Design Is AI Slop" — the pile-up test (@jonahwest.ai; audio- and caption-verified; → anti-ai-slop checklist addendum)
+- How to add Google OAuth to your project — Cloud Console setup walkthrough (@nikhilhuhcodes; audio- and caption-verified)
+- 3 advanced AI projects that impress hiring managers — agent orchestration, hybrid RAG, LLM gateway (@kevinnaughtonjr; screenshot-verified)
+- "THE PEN TEST" — AI reconstructs hidden handwriting by tracking half a pen frame-by-frame (@kings_creation.5; caption- and cover-verified; → DigitNet air-writing)

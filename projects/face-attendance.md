@@ -40,3 +40,7 @@ Phases 0–3 closed and live: landing → register (consent-gated camera) → ve
 ## Supabase pause (1–2 Dec 2026)
 - **Warning 1 Dec:** Supabase warned this project (ref `bwjgtbuytiemssovxrgy`, via Vercel Marketplace) will be paused soon for free-tier inactivity — the same warning that already PAUSED the WhyRisk project the same day.
 - **UPDATE 2 Dec — CONFIRMED PAUSED:** Supabase emailed 1 Dec 17:41 PKT that the project was actually PAUSED after 7 days of inactivity. Until unpaused, login, registration and attendance logging fail even though the site may still load. Unpause ask delivered to the owner 2 Dec 08:17 PKT (dashboard Resume link, ~1 minute, 90-day restore window); still unconfirmed. WhyRisk carries the same state — see `medisight.md`. After both unpauses, set the keep-alive routine so neither pauses again.
+
+## Update — 12–14 Dec 2026: backend restored
+
+Supabase free-tier pause resolved alongside WhyRisk: restore requested 13 Dec, verified ACTIVE_HEALTHY 14 Dec, all projects online. Covered by the same 48h keep-alive/auto-restore automation — free-tier backends get a watcher at launch from now on, not after the first silent pause.

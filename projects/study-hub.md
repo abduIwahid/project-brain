@@ -235,3 +235,10 @@ PDF opens" complaint was investigated and NOT reproduced (three different PDFs
 opened correctly in a live click test) — **lesson: check the live site first
 and suspect phone/in-app-browser cache before re-fixing anything.** Base any
 `files.json` edit on the remote copy; a local clone goes stale silently.
+
+## Update — 12–17 Dec 2026: Flow theme, 93 files, two root-cause fixes
+
+- **12 Dec:** Flow theme live after a GIF-preview loop (preview as motion, not a link — the owner judges feel, and a still cannot show it).
+- **13–16 Dec:** 89 → **93 files** (DAA Graph Algorithms, Web Lectures 9/10/11 PPTX→PDF); AI summary/quiz/viva caches complete for every PDF.
+- **17 Dec green-screen bug fixed live:** clicking a course left the scroll deep in the landing page, showing the green footer; route changes now scroll to top instantly (material deep-links excepted).
+- **17 Dec cache-sweep root cause fixed:** a GitHub rate-limit listing failure was being treated as "no files", so the sweep could wipe/skip caches; a listing failure now **skips the sweep entirely** — never let a failed read masquerade as an empty state.

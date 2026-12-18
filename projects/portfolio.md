@@ -495,3 +495,9 @@ From reel #258's format, owner-tuned over ~10 preview rounds. THE RULE (owner's 
   to something that doesn't run.
 - **8 Dec:** the one-question-at-a-time contact form (saved-reference #315)
   filed as a candidate, not applied.
+
+## Update — 16–18 Dec 2026: audit fixes + article live
+
+- **16 Dec:** 4-specialist audit shipped and live-verified: www canonical/OG/sitemap/robots, per-page OG/Twitter cards, Person JSON-LD, recruiter identity + availability in the hero, favicon, proof strip with honest numbers, dead code removed.
+- **17 Dec:** first Writing-section article live (Feature Engineering in Machine Learning) with figures, code, references and a PDF link — the portfolio is now also a publishing surface, not only a project gallery.
+- **18 Dec:** proof strip updated to DigitNet's v4 numbers (98.97%) the same round the model shipped — **public numbers must move in the same round as the thing they describe, or they silently go stale.**

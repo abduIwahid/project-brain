@@ -16,3 +16,10 @@ Apply to every landing page / frontend build before calling it done. A page "loo
 **The second pass (the reel's real lesson):** zero tells still leaves a page looking like a template. After the fixes, review the page like an art director — composition, focal point, whether the product sells itself — and adjust layout/imagery, not just rules.
 
 Source: saved-reference #311 (lepadatu.dev, skill by @elayadesigns). Filed 6 Dec 2026.
+
+## Addendum 12 Dec 2026 — "20 Signs a Design Is AI Slop" (saved-reference #321)
+
+None of these is bad alone; the pile-up screams AI. Before shipping a landing, count how many appear together and cut the generic ones first if the count climbs:
+arrows on every button · little dots between words · overusing eyebrows · cream backgrounds · one italic word in the headline · sparkle icons · everything in a card · the word "quiet" · numbered sections · pulsing green dots · blurry glows behind the hero · Instrument Serif · colored left borders · three icon cards in a row · pills above the headline · the word "real" · made-up stats · two-word sentences · sections fading on scroll · dithering.
+
+Self-check note: a cream background or one italic serif headline word inside a distinctive system is a choice, not slop. The danger is accumulation.

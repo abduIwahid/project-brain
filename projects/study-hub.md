@@ -242,3 +242,6 @@ and suspect phone/in-app-browser cache before re-fixing anything.** Base any
 - **13–16 Dec:** 89 → **93 files** (DAA Graph Algorithms, Web Lectures 9/10/11 PPTX→PDF); AI summary/quiz/viva caches complete for every PDF.
 - **17 Dec green-screen bug fixed live:** clicking a course left the scroll deep in the landing page, showing the green footer; route changes now scroll to top instantly (material deep-links excepted).
 - **17 Dec cache-sweep root cause fixed:** a GitHub rate-limit listing failure was being treated as "no files", so the sweep could wipe/skip caches; a listing failure now **skips the sweep entirely** — never let a failed read masquerade as an empty state.
+
+## Update — 19 Dec 2026: dependency cleanup
+Repo cleanup shipped and read-back verified: pruned unused packages (the AI calls are plain REST `fetch`, so the vendor SDK and a PDF parser were dead weight — only the zip library is actually used), dropped a bogus `main` entry, added the lockfile; clean `npm ci` + library test passed, live site 200. Lesson: **audit `package.json` against what the code actually imports — an unused SDK is install time, audit noise and attack surface for nothing; and a committed lockfile is what makes `npm ci` reproducible.**

@@ -25,3 +25,7 @@ printable standee are part of the product. Bulk upload resizes in the browser
 ## Open
 Matching-threshold tuning (0.6 starting value), matching unit tests, worker
 hosting (runs on demand for now).
+
+## Update — 20–21 Dec 2026: keep-alive proven, with a warning
+- **20 Dec:** Supabase warned the project was scheduled to pause for inactivity. A morning check showed all projects ACTIVE_HEALTHY — yet a sibling project paused the same evening. **A healthy snapshot in the morning is not a guarantee for the evening.**
+- Keep-alive upgraded from a bare ping to a **read-only DB query + auth ping every 48h**; first live run 21 Dec: Evently ACTIVE_HEALTHY (ping 200, db_query=ok) — the mechanism is proven for healthy projects. Lesson: ping the database itself, not just the auth endpoint, and verify the automation's first live run before claiming a project is safe.

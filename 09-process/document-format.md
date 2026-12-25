@@ -26,3 +26,8 @@ Apply ALL of these on first delivery of any article/report-style document, witho
 ## Process
 - Organized first delivery; verify page breaks and ToC page numbers against the rendered PDF before sending; if pagination changes, update ToC numbers in the same round.
 - Assignment documents keep their separate fixed spec (title-page template, Calibri, no italics); this file is for articles/reports.
+
+## Standing additions — 21 Dec 2026 (apply unasked)
+- **Title page = the institution's own template, always:** start from the official template file and change only the field values; never design a title page from scratch unless explicitly told to change it. (Supersedes "proper, good-looking title page" above for assignment/institution documents.)
+- **Assignment/file naming is a fixed convention, not descriptive names:** one consistent ID-based filename pattern with the right extension, every time, unless explicitly changed. A predictable name beats a clever one when files are collected in bulk.
+- **Screenshot assignments:** screenshots properly cropped, under the relevant task heading in the relevant place, consistent font/image sizes, proper alignment, no extra explanation, depth/shadow on every image, smaller images ~2–3 per page, each task 1–2 pages, every new task starts on a new page.

@@ -65,3 +65,6 @@ judged not-an-FYP, with reasons: a shipped product with no ML core.
 ## Update — 15 Dec 2026: Top 10 presented
 
 Top 10 scored /70 with sequels benched (a sequel never ranks first): Ishara 58, RetinaScreen 58, CampusGPT 56, BowlGuard 56, GroundTutor 53, KhansiCheck 53, QadamCheck 53, Nastaliq OCR 52, UrduVoice 52, Roman-Urdu NLP 51. Bench: Face Attendance 2.0 (59), AgriSymbol (55), WhyRisk-X (54) — higher scores, held back by the no-sequel rule. Final choice deliberately deferred to the 6th-semester supervisor conversation. Judging order stands: real problem → users attract themselves → domain relevance → not already implemented, with ambition/novelty weighing most.
+
+## Update — 20 Dec 2026: weekly pass reprices three ideas down
+Roman-Urdu NLP 51→45 (a 99k corpus already exists), Nigran 51→45 (published video-anomaly models + an operational safe-city programme), FloodLens 50→46 (operational satellite flood mapping exists; the local-data gap is real but narrow). TOP100 53→55 (cattle/buffalo weight estimation, cervical VIA screening). Shortlist order now: Ishara #1, CampusGPT #2, RetinaScreen #3, BowlGuard #4. Standing lesson reinforced: **originality is checked against this year's literature and deployed systems, not last year's memory — ideas mostly lose points on re-check, and that is the system working.**

@@ -2,7 +2,7 @@
 
 Every filed reference in the order it appears in the archive (groups are mostly newest-first). Full text: `saved-references-part-*.md` in this folder.
 
-**335 indexed entries.**
+**337 indexed entries.**
 
 - brag — turn a project into a launch video, from the codebase (via @v.i.s.h.ai)
 - Portfolio hero inspiration — @echo__builds, "I hate boring Portfolio Websites" (Instagram reel)
@@ -340,3 +340,6 @@ Every filed reference in the order it appears in the archive (groups are mostly 
 - How to add Google OAuth to your project — Cloud Console setup walkthrough (@nikhilhuhcodes; audio- and caption-verified)
 - 3 advanced AI projects that impress hiring managers — agent orchestration, hybrid RAG, LLM gateway (@kevinnaughtonjr; screenshot-verified)
 - "THE PEN TEST" — AI reconstructs hidden handwriting by tracking half a pen frame-by-frame (@kings_creation.5; caption- and cover-verified; → DigitNet air-writing)
+
+- "Design Rule: Leading adjustments" — long single-column text needs bigger type + looser leading, ~7–10 words per line (@designs_by_max; caption- and cover-verified)
+- "Why every AI-built website looks the same" — 3 skills: Taste, System, Review (@sudoengineer.ai; caption-, cover- and page-summary-verified; → website-audit REVIEW step)

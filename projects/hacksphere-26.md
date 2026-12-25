@@ -22,3 +22,7 @@ queue. 47/47 tests.
   untouched — **renaming a webhook project breaks the webhook.**
 - 6 Dec: counter-billing mode added (barcode scan, same stock/ledger, 63/63 tests).
 - Lesson kept generic: any token pasted into chat gets rotated, immediately.
+
+## Update — 20–21 Dec 2026: free-tier pause, keep-alive limits
+- **20 Dec:** the Apna Kiryana Supabase project PAUSED for inactivity (warned 19 Dec → ACTIVE_HEALTHY on the 20 Dec morning check → paused by evening). Dashboard unpause is available within one year.
+- **21 Dec:** first live run of the upgraded keep-alive (read-only DB query + auth ping q48h): this project was already INACTIVE, restore was requested by the script, outcome unconfirmed; sibling projects were ACTIVE_HEALTHY on the same run. Lesson: keep-alive prevents pauses, it does not reliably resurrect them — install it at launch, and treat a restore request as unproven until the project reads healthy again.

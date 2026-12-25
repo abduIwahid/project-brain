@@ -16,6 +16,8 @@ The agent/AI toolbox (Ponytail, Hallmark, Impeccable, last30days, REA, Graphify,
 - **Sileo** — React toasts done properly.
 - **SaaS Boilerplate** (github.com/ixartz/SaaS-Boilerplate, 7.5K stars, MIT, pushed 1 Dec 2026) — free full-stack Next.js 16 starter: multi-tenancy + RBAC, Clerk auth, Drizzle ORM, Stripe billing, shadcn/ui, Vitest + Playwright, Sentry, GitHub Actions CI. The actively maintained free starter in a field where the official Vercel one has gone stale — reach for it when a new product needs auth + billing + tests from day one instead of a bare scaffold.
 
+- **TanStack Query** (github.com/TanStack/query, ~51K stars, MIT, updated 18 Dec 2026) — server-state cache for React/Next.js: fetching, caching, background refetch, mutations with invalidation. The missing layer between hand-rolled `useEffect` fetching and a full state library — reach for it when a dashboard/app surface talks to an API repeatedly; client-only UI state still belongs in plain React state/Zustand-class tools, not here.
+
 ## Backend & hosting (free tiers that work)
 - **Vercel** — Next.js and static sites, serverless functions, custom domains.
 - **GitHub Pages** — vanilla sites, zero config.
@@ -28,6 +30,8 @@ The agent/AI toolbox (Ponytail, Hallmark, Impeccable, last30days, REA, Graphify,
 - **Supabase** — Postgres + auth + RLS + storage (the default for new full-stack work).
 - **Neon** — serverless Postgres when Supabase is more than the job needs.
 
+- **Better Auth** (github.com/better-auth/better-auth, ~31.2K stars, MIT, release v1.7.32 on 23 Dec 2026) — framework-agnostic TypeScript auth that runs inside your own app/database: email/password, OAuth, 2FA, organisations, plugins. Now part of Vercel, remains MIT and platform-agnostic. Supabase Auth stays the default when Supabase is the backend; Better Auth is the answer when auth must live in your own Postgres/Next.js app without a hosted auth bill — never hand-roll sessions instead.
+
 ## ML / LLM operations
 - **Langfuse** (github.com/langfuse/langfuse, 38.5K stars, MIT core, pushed 11 Dec 2026) — open-source LLM/agent observability, evals and prompt management: the "what did my AI feature actually do in production" layer. MLflow tracks training runs, not live LLM calls — this is the missing half beside it.
 - **uv** (github.com/astral-sh/uv, 93K stars, Apache-2.0, pushed 11 Dec 2026) — extremely fast Python package/project manager (Rust); replaces pip/venv/pyenv friction in FastAPI and ML projects.
@@ -39,6 +43,8 @@ The agent/AI toolbox (Ponytail, Hallmark, Impeccable, last30days, REA, Graphify,
 - **is-it-vibecoded** (is-it-vibecoded.vercel.app) — a slop-score sanity check for AI-built sites; pair with the de-slop list in `../01-design-system/frontend-preferences.md`.
 - **Google Search Console** — verify, submit sitemap.xml, keep robots.txt + llms.txt + OG cards in place (raster og:image, same-domain, redirect-free).
 - The 15-phase audit: `../09-process/website-audit-playbook.md`.
+
+- **Playwright** (github.com/microsoft/playwright, Apache-2.0, Microsoft-maintained, stable 1.65.x Nov 2026) — end-to-end browser testing across Chromium/Firefox/WebKit with auto-waiting, semantic locators, trace viewer and parallel CI sharding. This repo's pre-ship gate says verify live as a user; Playwright is how that check becomes repeatable instead of manual — the first suite to add when a project grows login/checkout/dashboard flows that must not regress silently.
 
 ## Domains (free names, honestly labelled)
 - **is-a.dev** — free `yourname.is-a.dev` via a GitHub PR; for developer projects; no renewal.
